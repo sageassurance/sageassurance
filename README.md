@@ -29,8 +29,9 @@ My portfolio assessments apply **ISO/IEC 27001 Annex A, NIST CSF 2.0, and NIST R
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Harborline Public Services](https://github.com/sageassurance/grc-intellectual-property-governance/tree/main/case-studies/harborline-public-services) | Mapped all 93 ISO/IEC 27001:2022 Annex A controls, built a NIST RMF risk register and weighted vendor assessments, and reported results from a simulated security awareness exercise. |
-| [Alderline Civic Systems](https://github.com/sageassurance/grc-intellectual-property-governance/tree/main/case-studies/alderline-civic-systems) | Assessed vendor exposure to resident data, scored NIST CSF gaps, drafted a vendor data protection policy, and designed an incident response tabletop and independent retest. |
+| [Harborline Public Services](https://github.com/sageassurance/harborline-cybersecurity-assurance) | Mapped all 93 ISO/IEC 27001:2022 Annex A controls, built a NIST RMF risk register and weighted vendor assessments, and reported results from a simulated security awareness exercise. |
+| [Alderline Civic Systems](https://github.com/sageassurance/alderline-vendor-cyber-risk) | Assessed vendor exposure to resident data, scored NIST CSF gaps, drafted a vendor data protection policy, and designed an incident response tabletop and independent retest. |
+| [Meridian GRC Audit Readiness](https://github.com/sageassurance/meridian-grc-audit-readiness) | Assessed account offboarding, vulnerability remediation, and vendor risk. Linked control findings to corrective actions and assembled a simulated audit package. |
 | [Enterprise Intellectual Property Governance & Compliance Assessment](https://github.com/sageassurance/grc-intellectual-property-governance) | Developed proposed policies and linked risks, controls, evidence, and remediation in an Excel GRC workbook. Documented simulated audit findings and briefed decision-makers in a portfolio exercise. |
 
 These projects use fictional organizations, scenario evidence, and simulated results.
