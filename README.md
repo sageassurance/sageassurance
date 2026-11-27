@@ -1,18 +1,40 @@
 # Cierra Jennings
 
-I’m pursuing cybersecurity work focused on protecting systems and data. My portfolio combines defensive security labs with cybersecurity governance, risk, and compliance (GRC). I’m interested in how teams prevent unauthorized access, detect suspicious activity, and verify that security controls work.
+**Cybersecurity GRC · AI Governance · Project Management Professional (PMP)**
 
-## Defensive security labs
+I’m a PMP-certified project management professional with **13+ years of project management experience**. My career focus is protecting systems and data through cybersecurity governance, risk, and compliance (GRC) and AI governance. I bring a project management lens to security work: assigning ownership, tracking remediation, and defining what evidence will show that a fix works.
 
-- **Access control and hardening:** Practiced Active Directory and Group Policy, NTFS permissions, and Linux file ownership to understand how access restrictions are enforced.
-- **Endpoint protection and recovery:** Practiced configuring Microsoft Defender and BitLocker, applying Windows updates, and restoring files from backups.
-- **Network defense and monitoring:** Practiced VLAN segmentation and secure wireless configuration, reviewed Cisco switch and pfSense logs, and used Wireshark to inspect lab traffic.
+This portfolio documents my work in security policy, risk assessment, third-party assurance, and control validation. I’m developing an AI governance focus around AI use inventories, risk and impact assessment, oversight, and the protection of sensitive data.
 
-## Cybersecurity governance and assurance project
+## Certification
 
-**Enterprise Intellectual Property Governance & Compliance Assessment** is an independent educational simulation about protecting proprietary software and responding to unauthorized use.
+- **Project Management Professional (PMP)** · Project Management Institute
 
-- Developed proposed controls and policies for source-code access, software approval, insider risk, and incident escalation.
-- Built an Excel workbook linking security risks to controls, evidence requests, and remediation actions.
-- Designed tests for seven proposed controls and evaluated 14 fictional records. Documented five illustrative findings and the evidence needed for independent retesting.
-- Prepared a leadership briefing proposing containment, evidence preservation, and independent oversight.
+## Currently Studying
+
+- **Information Analyst certification** · In progress
+- **Network Security degree** · In progress
+
+## Core Competencies
+
+| Cybersecurity GRC | Defensive Security Labs | Project Management |
+| --- | --- | --- |
+| Risk registers, policy development, and control mapping | Identity and access controls, endpoint protection, and network segmentation | Planning, stakeholder coordination, and milestone tracking |
+| Third-party risk and vendor assurance | Log review, incident escalation, and evidence handling | Risk and issue tracking, corrective actions, and executive reporting |
+| Control testing, gap assessments, and remediation verification | Active Directory, Group Policy, Microsoft Defender, BitLocker, Wireshark, and pfSense | Ownership, due dates, and acceptance criteria |
+
+My portfolio assessments apply **ISO/IEC 27001 Annex A, NIST CSF 2.0, and NIST RMF**. AI governance is a career and project focus, with portfolio work in development.
+
+## Featured Projects
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Harborline Public Services](https://github.com/sageassurance/grc-intellectual-property-governance/tree/main/case-studies/harborline-public-services) | Mapped all 93 ISO/IEC 27001:2022 Annex A controls, built a NIST RMF risk register and weighted vendor assessments, and reported results from a simulated security awareness exercise. |
+| [Alderline Civic Systems](https://github.com/sageassurance/grc-intellectual-property-governance/tree/main/case-studies/alderline-civic-systems) | Assessed vendor exposure to resident data, scored NIST CSF gaps, drafted a vendor data protection policy, and designed an incident response tabletop and independent retest. |
+| [Enterprise Intellectual Property Governance & Compliance Assessment](https://github.com/sageassurance/grc-intellectual-property-governance) | Developed proposed policies and linked risks, controls, evidence, and remediation in an Excel GRC workbook. Documented simulated audit findings and briefed decision-makers in a portfolio exercise. |
+
+These projects use fictional organizations, scenario evidence, and simulated results.
+
+## Career Focus
+
+Cybersecurity GRC, AI governance, third-party cyber risk, and security assurance.
