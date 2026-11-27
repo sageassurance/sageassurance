@@ -2,7 +2,7 @@
 
 **Cybersecurity GRC · AI Governance · Project Management Professional (PMP)**
 
-I’m a PMP-certified project management professional with **13+ years of project management experience**. My career focus is protecting systems and data through cybersecurity governance, risk, and compliance (GRC) and AI governance. I bring a project management lens to security work: assigning ownership, tracking remediation, and defining what evidence will show that a fix works.
+I’m a PMP-certified project management professional with **13+ years of project management experience**. My career focus is protecting systems and data through cybersecurity governance, risk, and compliance (GRC) and AI governance. I apply my project management experience to security work by assigning control owners, tracking remediation, and defining the evidence needed to verify fixes.
 
 This portfolio documents my work in security policy, risk assessment, third-party assurance, and control validation. I’m developing an AI governance focus around AI use inventories, risk and impact assessment, oversight, and the protection of sensitive data.
 
@@ -35,6 +35,6 @@ My portfolio assessments apply **ISO/IEC 27001 Annex A, NIST CSF 2.0, and NIST R
 
 These projects use fictional organizations, scenario evidence, and simulated results.
 
-## Career Focus
+## Target Roles
 
-Cybersecurity GRC, AI governance, third-party cyber risk, and security assurance.
+Cybersecurity GRC Analyst, Cyber Risk Analyst, Third-Party Risk Analyst, and Security Assurance Analyst. I’m also pursuing AI governance and AI risk roles focused on oversight, risk assessment, and protecting sensitive data.
