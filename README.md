@@ -8,7 +8,7 @@ This portfolio documents my work in security policy, risk assessment, third-part
 
 ## Certification
 
-- **Project Management Professional (PMP)** · Project Management Institute
+- **Project Management Professional (PMP)** · 
 
 ## Currently Studying
 
